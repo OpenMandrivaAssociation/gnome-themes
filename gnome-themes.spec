@@ -16,6 +16,11 @@ Patch0:		clearlooks-0.6.2-clearlooks-gtkrc-options.patch
 Patch1:		clearlooks-automake-1.13.patch
 BuildArch:	noarch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	intltool
 BuildRequires:	pkgconfig(gtk-engines-2)
 BuildRequires:	pkgconfig(icon-naming-utils)
